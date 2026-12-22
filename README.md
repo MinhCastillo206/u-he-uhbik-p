@@ -62,3 +62,4 @@ Sync the LFO to host tempo from day one and leave it there until you have a reas
 u-he Uhbik P is a plugin by u-he. Windows is a trademark of Microsoft Corporation. This page is an independent write up and is not affiliated with or endorsed by u-he.
 
 <!-- m:9f089e3472 -->
+
